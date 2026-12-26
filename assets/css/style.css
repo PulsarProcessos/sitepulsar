@@ -40,7 +40,7 @@ p { margin: 0; }
 a { color: var(--dourado-escuro); }
 a:hover { color: #6E3F12; }
 
-.wrap { max-width: 1200px; margin: 0 auto; padding: 0 32px; }
+.wrap { max-width: 1200px; margin: 0 auto; padding-left: 32px; padding-right: 32px; }
 .secao { padding: 96px 0; }
 .escuro { background: var(--grafite); color: #fff; }
 .preto { background: var(--preto); color: #fff; }
@@ -98,7 +98,7 @@ a:hover { color: #6E3F12; }
 @keyframes pulsar { from { transform: scale(.62); opacity: .55; } to { transform: scale(1.18); opacity: 0; } }
 
 /* Hero das páginas internas */
-.hero-interno { padding: 80px 0 48px; }
+.hero-interno { padding-top: 80px; padding-bottom: 48px; }
 .hero-interno h1 { font-size: 52px; line-height: 1.1; letter-spacing: -.02em; color: var(--grafite); margin: 12px 0; }
 .escuro .hero-interno h1, .preto .hero-interno h1 { color: #F5F0E8; }
 
@@ -128,7 +128,7 @@ a:hover { color: #6E3F12; }
 .lista-depois .lista-titulo { color: var(--dourado-claro); }
 
 /* Frase de impacto */
-.frase { text-align: center; padding: 112px 0; display: flex; flex-direction: column; align-items: center; gap: 24px; }
+.frase { text-align: center; padding-top: 112px; padding-bottom: 112px; display: flex; flex-direction: column; align-items: center; gap: 24px; }
 .frase .grande { font-family: 'Space Grotesk', sans-serif; font-size: 44px; line-height: 1.2; letter-spacing: -.015em; color: #F5F0E8; max-width: 900px; }
 .frase .sub { max-width: 640px; color: #BDB5A8; }
 
@@ -185,7 +185,7 @@ a:hover { color: #6E3F12; }
 .case .resultado strong { color: var(--dourado-claro); }
 
 /* ---------- Formulário ---------- */
-.contato { display: flex; flex-wrap: wrap; gap: 64px; align-items: flex-start; padding: 80px 0 96px; }
+.contato { display: flex; flex-wrap: wrap; gap: 64px; align-items: flex-start; padding-top: 80px; padding-bottom: 96px; }
 .contato .esquerda { flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 20px; }
 .contato .esquerda h1 { font-size: 48px; line-height: 1.1; letter-spacing: -.02em; color: var(--grafite); }
 .contato .item { border-top: 2px solid var(--dourado); padding-top: 14px; display: flex; flex-direction: column; gap: 4px; }
@@ -218,7 +218,7 @@ a:hover { color: #6E3F12; }
 
 /* ---------- Celular ---------- */
 @media (max-width: 720px) {
-  .wrap { padding: 0 20px; }
+  .wrap { padding-left: 20px; padding-right: 20px; }
   .secao { padding: 64px 0; }
   .hero .wrap { padding-top: 64px; padding-bottom: 72px; }
   .hero h1 { font-size: 44px; }
